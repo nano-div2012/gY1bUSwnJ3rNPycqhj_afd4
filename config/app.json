@@ -1,6 +1,13 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Role jaster",
+  "packageName": "com.web2apk.rolejasterasz7",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "camera",
+    "location",
+    "file_manager",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
